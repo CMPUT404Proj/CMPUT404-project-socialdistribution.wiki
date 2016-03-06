@@ -1,4 +1,4 @@
-#Libraries Installed#  
-##Pillow##  
-##Django REST Framework##    
+#Libraries Installed
+###Pillow
+###Django REST Framework
 

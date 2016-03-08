@@ -3,5 +3,5 @@
 /settings/  
 /friends  
 /profile/  
-/profile/<user_id> 
+/profile/<user_id>  
 / (main index)
